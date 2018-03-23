@@ -9,7 +9,7 @@ e.g. If Roslyn compiler assemblies are missing, it will cause DirectoryNotFoundE
 ### Minimal repro steps
 *What is the smallest, simplest set of steps to reproduce the issue. If needed, provide a project that demonstrates the issue.*  
 
-1. Create a web application project in VS 20115 targeting .Net framework 4.6
+1. Create a web application project in VS 2015 targeting .Net framework 4.6
 2. Build the project in VS
 3. Check the bin folder in project folder
 
